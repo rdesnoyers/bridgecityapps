@@ -66,7 +66,7 @@ h1 {
 .updated {
   font-size: 14px;
   color: var(--text-faint);
-  margin: 0;
+  margin: 0 0 20px;
 }
 
 /* ----------------------------------------------------------------- content */
@@ -124,6 +124,8 @@ a:hover { text-decoration: none; }
   font-weight: 700;
   word-break: break-all;
 }
+
+.aside { color: var(--text-muted); font-size: 15px; }
 
 .faq { margin-top: 8px; }
 
